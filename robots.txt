@@ -1,0 +1,21 @@
+# fawazmajeed.in
+# Open to search engines and to AI search assistants.
+# The AI crawlers are named so the intent is clear; "*" already allows everyone else.
+# Backup copies of old pages are kept out, so search and AI tools only see the current page.
+
+User-agent: *
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /index_Backup
+
+Sitemap: https://fawazmajeed.in/sitemap.xml

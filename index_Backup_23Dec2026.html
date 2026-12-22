@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fawaz Majeed — Head of IT · Regional IT Manager | ITSM, IT Operations &amp; Project Delivery</title>
+<meta name="description" content="Fawaz Majeed — IT leader with 17+ years across Louis Vuitton (LVMH), EDGE Group, ADNOC Group and Accenture. 65+ projects across 23 sites in 7 Middle East countries with zero business disruption.">
+<meta property="og:title" content="Fawaz Majeed — Senior IT Leader">
+<meta property="og:description" content="17+ years · Louis Vuitton (LVMH) · 65+ projects · 23 sites · 7 Middle East countries · Zero business disruption">
+<meta property="og:image" content="https://fawazmajeed.in/profile.jpg">
+<meta property="og:url" content="https://fawazmajeed.in/">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-F0J8ZVLGTE"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-F0J8ZVLGTE');
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Caveat:wght@500;600;700&family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* ════════════ TOKENS ════════════ */
+:root{
+  --ink:#221507;
+  --ink-soft:#5f4b36;
+  --ink-faint:#98805f;
+  --gold:#C9A96E;
+  --gold-deep:#8f6a28;
+  --gold-line:rgba(182,137,63,0.35);
+  --gold-tint:rgba(182,137,63,0.10);
+  --paper:#fffdf4;
+  --wood:#2a1505;
+  --serif:'Fraunces',Georgia,serif;
+  --sans:'Inter',-apple-system,'Segoe UI',sans-serif;
+  --hand:'Caveat',cursive;
+  --marker:'Permanent Marker',cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:100%;height:100%;background:#140c04}
+body{overflow:hidden;font-family:var(--sans)}
+
+/* ════════════ BOARD ════════════ */
+#board{
+  position:fixed;inset:0;
+  background:#c07d3a;
+  border:22px solid var(--wood);
+  box-shadow:inset 0 0 60px rgba(0,0,0,0.4),inset 0 0 120px rgba(0,0,0,0.2);
+  transform:translateY(100vh);
+  transition:transform 0.9s cubic-bezier(0.22,1,0.36,1);
+  overflow:hidden;
+}
+#board.visible{transform:translateY(0)}
+#board::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background-image:
+    radial-gradient(circle at 20% 30%,rgba(0,0,0,0.06) 1px,transparent 1px),
+    radial-gradient(circle at 60% 70%,rgba(0,0,0,0.05) 2px,transparent 2px),
+    radial-gradient(circle at 80% 15%,rgba(255,255,255,0.04) 1px,transparent 1px),
+    radial-gradient(circle at 40% 85%,rgba(0,0,0,0.04) 1px,transparent 1px);
+  background-size:14px 14px,22px 22px,18px 18px,11px 11px;
+}
+#board::after{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:radial-gradient(ellipse at center,transparent 40%,rgba(0,0,0,0.25) 100%);
+}
+
+/* ════════════ WRITING AREA ════════════ */
+#writing-area{
+  position:absolute;top:9%;left:50%;
+  transform:translateX(-50%);
+  text-align:center;z-index:10;
+  width:min(560px,88vw);
+}
+#wr-name{
+  font-family:var(--marker);
+  font-size:clamp(2.6rem,5vw,4.6rem);
+  color:#1a0e04;line-height:1.1;
+  min-height:1.15em;letter-spacing:2px;
+}
+#wr-underline{display:block;width:100%;height:14px;margin:-4px 0 4px}
+#wr-underline path{
+  stroke:var(--gold);stroke-width:3;fill:none;stroke-linecap:round;
+  stroke-dasharray:420;stroke-dashoffset:420;
+  transition:stroke-dashoffset 0.9s cubic-bezier(0.4,0,0.2,1);
+}
+#wr-title{
+  font-family:var(--hand);
+  font-size:clamp(1.3rem,2.5vw,1.95rem);
+  color:#2a1505;font-weight:600;
+  letter-spacing:3px;min-height:1.4em;margin-bottom:10px;
+}
+#wr-question{
+  font-family:var(--hand);
+  font-size:clamp(1rem,1.8vw,1.35rem);
+  color:#4a3020;min-height:1.6em;
+}
+.cursor{
+  display:inline-block;width:3px;height:1em;
+  background:#1a0e04;margin-left:2px;vertical-align:middle;
+  animation:blink-cur 0.6s steps(1) infinite;
+}
+@keyframes blink-cur{0%,100%{opacity:1}50%{opacity:0}}
+
+/* ════════════ POLAROID ════════════ */
+#polaroid{
+  position:absolute;top:5%;right:3.5%;z-index:15;
+  width:clamp(84px,7.5vw,106px);
+  background:#fdfbf4;padding:6px 6px 8px;
+  transform:rotate(3.5deg);
+  box-shadow:0 3px 8px rgba(20,10,2,0.3),0 12px 30px rgba(20,10,2,0.35);
+  opacity:0;transition:opacity 0.6s ease 0.4s,transform 0.35s cubic-bezier(0.34,1.4,0.64,1);
+}
+#board.visible #polaroid{opacity:1}
+#polaroid:hover{transform:rotate(1.5deg) translateY(-4px)}
+#polaroid img{
+  width:100%;height:clamp(96px,8.6vw,122px) !important;
+  object-fit:cover;object-position:top center;
+  display:block;filter:saturate(0.96);
+}
+
+/* ════════════ PIN ════════════ */
+.pin{position:absolute;top:-13px;left:50%;transform:translateX(-50%);width:22px;height:24px;z-index:6;pointer-events:none}
+.pin::before{
+  content:'';display:block;width:14px;height:14px;border-radius:50%;margin:0 auto;
+  background:radial-gradient(circle at 38% 35%,#f0d080,var(--gold) 60%,#a07020);
+  border:1.5px solid rgba(0,0,0,0.2);
+  box-shadow:0 2px 4px rgba(0,0,0,0.4);
+}
+.pin::after{
+  content:'';display:block;width:3px;height:9px;margin:-1px auto 0;
+  background:linear-gradient(to bottom,#b08030,#705010);
+  border-radius:0 0 2px 2px;
+}
+
+/* ════════════ STAT STRIP ════════════ */
+#stat-strip{
+  position:absolute;bottom:3.5%;left:50%;transform:translateX(-50%) rotate(-0.8deg);
+  z-index:25;
+  display:flex;gap:0;
+  background:#e9ddc4;
+  box-shadow:0 3px 8px rgba(20,10,2,0.3),0 14px 34px rgba(20,10,2,0.3);
+  border-radius:3px;padding:10px 8px 8px;
+  opacity:0;transition:opacity 0.6s ease 0.8s;
+}
+#board.visible #stat-strip{opacity:1}
+#stat-strip .pin{top:-11px}
+.strip-item{padding:2px clamp(12px,1.8vw,26px);text-align:center;position:relative}
+.strip-item + .strip-item::before{
+  content:'';position:absolute;left:0;top:18%;bottom:18%;width:1px;
+  background:rgba(34,21,7,0.15);
+}
+.strip-item .v{
+  font-family:var(--marker);font-size:clamp(1rem,1.7vw,1.4rem);
+  color:#2a1505;line-height:1.2;display:block;
+}
+.strip-item .l{
+  font-family:var(--hand);font-size:clamp(0.82rem,1.2vw,1rem);font-weight:600;
+  color:#6b5540;display:block;
+}
+
+/* ════════════ STICKY NOTES ════════════ */
+#notes{position:absolute;inset:0;z-index:20;pointer-events:none;perspective:1200px;overflow:visible}
+.note{
+  width:clamp(112px,13vw,168px);
+  min-height:clamp(112px,13vw,168px);
+  position:absolute;left:var(--nx);top:var(--ny);
+  cursor:pointer;pointer-events:auto;
+  transform:rotate(var(--r)) translateY(120px);
+  opacity:0;
+  transform-origin:top center;transform-style:preserve-3d;
+  transition:opacity 0.01s,filter 0.2s;
+  filter:drop-shadow(3px 8px 10px rgba(0,0,0,0.35));
+  border:none;background:none;font:inherit;text-align:center;
+}
+.note:focus-visible{outline:3px solid var(--gold);outline-offset:4px;border-radius:4px}
+.note.dropped{
+  transition:filter 0.2s;
+  animation:drop-in 0.6s cubic-bezier(0.34,1.38,0.64,1) forwards;
+}
+.note:hover{filter:drop-shadow(5px 14px 18px rgba(0,0,0,0.5));z-index:30}
+.note:hover .note-body{transform:translateY(-6px) rotate(calc(var(--r) * 0.3))}
+.note.fluttering{animation:flutter 1.4s ease-in-out forwards}
+.note-body{
+  width:100%;min-height:clamp(112px,13vw,168px);
+  padding:20px 12px 16px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  position:relative;transition:transform 0.2s ease;
+}
+.note-body::after{
+  content:'';position:absolute;bottom:0;right:0;width:22px;height:22px;
+  background:linear-gradient(225deg,rgba(0,0,0,0.15) 50%,transparent 50%);
+}
+.note-lines{position:absolute;inset:34px 10px 14px;display:flex;flex-direction:column;gap:18px;pointer-events:none}
+.note-lines span{display:block;height:1px;background:rgba(0,0,0,0.08)}
+.note-label{
+  font-family:var(--hand);font-weight:700;
+  font-size:clamp(1.05rem,1.5vw,1.35rem);
+  color:#2a1a0a;letter-spacing:0.5px;
+  position:relative;z-index:2;
+}
+.note-hint{
+  font-family:var(--hand);font-size:0.82rem;font-weight:600;
+  color:rgba(42,26,10,0.55);position:relative;z-index:2;margin-top:2px;
+}
+.note-icon{display:flex;align-items:center;justify-content:center;margin-bottom:6px;position:relative;z-index:2}
+.n-yellow .note-body{background-image:linear-gradient(135deg,#fdf6bd 0%,#f7e98a 100%)}
+.n-green  .note-body{background-image:linear-gradient(135deg,#ddf3e0 0%,#bfe8c8 100%)}
+.n-blue   .note-body{background-image:linear-gradient(135deg,#ddeffa 0%,#bde0f2 100%)}
+.n-peach  .note-body{background-image:linear-gradient(135deg,#fdead2 0%,#f8d5a8 100%)}
+.n-lavender .note-body{background-image:linear-gradient(135deg,#f0e6fa 0%,#e0cdf2 100%)}
+
+@keyframes drop-in{
+  0%  {transform:rotate(var(--r)) translateY(-420px);opacity:0}
+  50% {opacity:1}
+  70% {transform:rotate(var(--r)) translateY(18px)}
+  85% {transform:rotate(var(--r)) translateY(-8px)}
+  100%{transform:rotate(var(--r)) translateY(0);opacity:1}
+}
+@keyframes flutter{
+  0%  {transform:rotate(var(--r)) rotateX(0deg)}
+  12% {transform:rotate(var(--r)) rotateX(-18deg) rotateZ(1.5deg)}
+  28% {transform:rotate(var(--r)) rotateX(9deg)  rotateZ(-1deg)}
+  44% {transform:rotate(var(--r)) rotateX(-5deg)}
+  60% {transform:rotate(var(--r)) rotateX(3deg)}
+  78% {transform:rotate(var(--r)) rotateX(-1.5deg)}
+  100%{transform:rotate(var(--r)) rotateX(0deg)}
+}
+
+/* ════════════ OVERLAY ════════════ */
+#overlay{
+  position:fixed;inset:0;z-index:100;
+  background:rgba(20,12,4,0);
+  pointer-events:none;transition:background 0.4s ease;
+}
+#overlay.dim{background:rgba(20,12,4,0.72);pointer-events:all}
+
+/* ════════════ PANELS ════════════ */
+.panel{
+  position:fixed;z-index:200;
+  background:var(--paper);
+  border-radius:6px;
+  box-shadow:0 30px 80px rgba(0,0,0,0.5),0 0 0 1px rgba(0,0,0,0.08);
+  overflow:hidden;
+  opacity:0;pointer-events:none;
+  transform:scale(0.6);
+  transition:opacity 0.4s cubic-bezier(0.34,1.3,0.64,1),transform 0.4s cubic-bezier(0.34,1.3,0.64,1);
+}
+.panel.open{
+  opacity:1;pointer-events:all;
+  transform:scale(1);
+  top:3vh!important;left:4vw!important;
+  width:92vw!important;height:94vh!important;
+}
+.panel-paper{
+  width:100%;height:100%;overflow-y:auto;
+  padding:clamp(28px,4vw,54px) clamp(20px,4.5vw,58px) clamp(40px,5vw,60px);
+  position:relative;
+  background-image:radial-gradient(circle at 30% 20%,rgba(34,21,7,0.015) 1px,transparent 1px);
+  background-size:11px 11px;
+  overscroll-behavior:contain;
+  scrollbar-width:thin;scrollbar-color:var(--gold) rgba(0,0,0,0.05);
+}
+.panel-paper::-webkit-scrollbar{width:5px}
+.panel-paper::-webkit-scrollbar-track{background:rgba(0,0,0,0.05)}
+.panel-paper::-webkit-scrollbar-thumb{background:var(--gold);border-radius:3px}
+
+.close-btn{
+  position:sticky;top:0;float:right;z-index:10;
+  display:flex;align-items:center;gap:6px;
+  background:var(--paper);
+  border:1.5px solid var(--gold-line);border-radius:30px;
+  cursor:pointer;padding:7px 16px;
+  font-family:var(--hand);font-size:1.05rem;font-weight:600;
+  color:var(--gold-deep);
+  transition:all 0.2s;margin-bottom:8px;
+  box-shadow:0 2px 8px rgba(34,21,7,0.08);
+}
+.close-btn:hover{background:var(--gold-tint);border-color:var(--gold);color:#5a3010}
+
+/* panel headings */
+.panel-eyebrow{
+  font-family:var(--hand);font-size:clamp(1.15rem,1.8vw,1.45rem);font-weight:600;
+  color:var(--gold-deep);display:flex;align-items:center;gap:12px;clear:none;
+}
+.panel-eyebrow::before{content:'';width:30px;height:2px;background:var(--gold);border-radius:2px;flex-shrink:0}
+.panel-title{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.7rem,3.4vw,2.5rem);
+  color:var(--ink);line-height:1.15;margin:4px 0 8px;
+}
+.panel-sub{
+  font-size:clamp(0.9rem,1.3vw,1rem);color:var(--ink-soft);
+  max-width:64ch;margin-bottom:26px;
+}
+
+/* cards inside panels */
+.pcard{
+  position:relative;background:#fffef9;
+  border:1px solid rgba(34,21,7,0.08);border-radius:12px;
+  box-shadow:0 1px 2px rgba(34,21,7,0.05),0 6px 20px rgba(34,21,7,0.07);
+  padding:clamp(18px,2.6vw,28px);
+  transition:transform 0.25s,box-shadow 0.25s;
+}
+.pcard:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(34,21,7,0.07),0 14px 34px rgba(34,21,7,0.12)}
+.pcard .pin{top:-12px}
+.pcard.flagship{
+  border:1.5px solid var(--gold-line);
+  background:linear-gradient(180deg,#fffef9 0%,#fdf6e6 100%);
+  box-shadow:0 2px 4px rgba(34,21,7,0.05),0 16px 40px rgba(182,137,63,0.15);
+}
+
+/* badges & lists */
+.badge-row{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.badge{
+  font-size:0.73rem;font-weight:600;letter-spacing:0.02em;
+  padding:3px 12px;border-radius:20px;
+  background:var(--gold-tint);color:var(--gold-deep);
+  border:1px solid var(--gold-line);white-space:nowrap;
+}
+.plist{list-style:none}
+.plist li{
+  position:relative;padding:3px 0 3px 22px;
+  font-size:0.92rem;color:var(--ink-soft);line-height:1.6;
+}
+.plist li::before{
+  content:'';position:absolute;left:3px;top:0.85em;
+  width:7px;height:7px;border-radius:50%;
+  border:1.5px solid var(--gold);
+}
+
+/* ── experience timeline ── */
+.timeline{position:relative;display:flex;flex-direction:column;gap:20px;margin-top:4px}
+.timeline::before{
+  content:'';position:absolute;left:8px;top:8px;bottom:8px;width:2px;
+  background:linear-gradient(to bottom,var(--gold),rgba(182,137,63,0.12));
+  border-radius:2px;
+}
+.trow{position:relative;padding-left:36px}
+.trow::before{
+  content:'';position:absolute;left:1px;top:24px;
+  width:15px;height:15px;border-radius:50%;
+  background:radial-gradient(circle at 36% 32%,#f4d992,var(--gold) 60%,#7d5a18);
+  border:2px solid var(--paper);
+  box-shadow:0 0 0 2px var(--gold-line),0 2px 5px rgba(34,21,7,0.25);
+}
+.job-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px}
+.job-co{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.08rem,1.8vw,1.32rem);color:var(--ink);
+}
+.job-flag{
+  font-family:var(--hand);font-size:1rem;font-weight:600;
+  color:var(--gold-deep);background:var(--gold-tint);
+  border:1px dashed var(--gold-line);border-radius:20px;padding:0 12px;
+}
+.job-meta{
+  font-size:0.76rem;font-weight:600;letter-spacing:0.06em;
+  text-transform:uppercase;color:var(--ink-faint);margin:3px 0 11px;
+}
+.job-meta .sep{color:var(--gold);margin:0 6px}
+
+/* ── projects ── */
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:22px}
+.kpi{
+  background:#fffef9;border:1px solid var(--gold-line);border-radius:11px;
+  text-align:center;padding:14px 6px 12px;
+  box-shadow:0 1px 2px rgba(34,21,7,0.05),0 5px 16px rgba(34,21,7,0.06);
+}
+.kpi .val{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.1rem,2vw,1.5rem);color:var(--gold-deep);display:block;line-height:1.15;
+}
+.kpi .lbl{font-size:0.62rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:var(--ink-faint);display:block;margin-top:3px}
+.folio-link{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  background:linear-gradient(120deg,#2e1c08,#4a2f10);
+  border-radius:13px;padding:clamp(16px,2.4vw,24px) clamp(18px,3vw,32px);
+  margin-bottom:30px;text-decoration:none;
+  box-shadow:0 2px 4px rgba(34,21,7,0.1),0 16px 40px rgba(34,21,7,0.2);
+  transition:transform 0.25s,box-shadow 0.25s;
+}
+.folio-link:hover{transform:translateY(-3px);box-shadow:0 4px 8px rgba(34,21,7,0.1),0 22px 50px rgba(34,21,7,0.28)}
+.folio-link .fl-txt strong{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1.02rem,1.7vw,1.28rem);color:#f6ecd9;display:block;
+}
+.folio-link .fl-txt span{font-size:0.84rem;color:rgba(246,236,217,0.65)}
+.folio-link .fl-cta{
+  flex-shrink:0;display:inline-flex;align-items:center;gap:8px;
+  font-size:0.76rem;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;
+  color:#241503;background:linear-gradient(135deg,#d8ab5c,var(--gold));
+  border-radius:26px;padding:10px 20px;
+}
+.years{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ycard .yr{
+  font-family:var(--serif);font-weight:700;font-size:1.45rem;color:var(--ink);
+  display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;
+}
+.ycard .yr small{font-family:var(--hand);font-size:1rem;font-weight:600;color:var(--gold-deep)}
+.ycard ul{margin-top:8px}
+
+/* ── expertise ── */
+.pillars{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}
+.pillar h3{
+  font-family:var(--serif);font-weight:600;
+  font-size:clamp(1rem,1.6vw,1.18rem);color:var(--ink);
+  display:flex;align-items:baseline;gap:10px;
+}
+.pillar h3 .idx{font-family:var(--serif);font-size:0.88rem;color:var(--gold);letter-spacing:0.06em}
+.pillar p{font-size:0.88rem;color:var(--ink-soft);margin-top:7px;line-height:1.6}
+.stack-card h3{font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--ink)}
+
+/* ── recognition ── */
+.feat-awards{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}
+.award h3{font-family:var(--serif);font-weight:600;font-size:clamp(0.98rem,1.5vw,1.15rem);color:var(--ink)}
+.award .amark{
+  width:38px;height:38px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--gold-tint);border:1px solid var(--gold-line);
+  font-size:1.1rem;margin-bottom:10px;
+}
+.award .ameta{
+  font-size:0.72rem;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;
+  color:var(--ink-faint);margin:3px 0 7px;
+}
+.award p{font-size:0.88rem;color:var(--ink-soft);line-height:1.6}
+.mini-awards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:26px}
+.mini-awards .award{padding:16px 18px}
+.mini-awards .amark{width:32px;height:32px;font-size:0.95rem;margin-bottom:8px}
+.mini-awards h3{font-size:0.92rem}
+.certs h3{font-family:var(--serif);font-weight:600;font-size:1.1rem;color:var(--ink);margin-bottom:10px}
+.cert-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px 28px}
+
+/* ── contact ── */
+.contact-grid{display:grid;grid-template-columns:0.95fr 1.05fr;gap:20px;align-items:start}
+.avail{
+  background:linear-gradient(160deg,#123a22,#1a5230);
+  border-radius:13px;padding:clamp(20px,2.8vw,30px);
+  color:#e9f5ec;
+  box-shadow:0 2px 4px rgba(34,21,7,0.1),0 16px 40px rgba(18,58,34,0.3);
+}
+.avail .dot{
+  display:inline-block;width:9px;height:9px;border-radius:50%;
+  background:#4ade80;margin-right:8px;
+  animation:pulse 2s infinite;
+}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(74,222,128,0.45)}70%{box-shadow:0 0 0 9px rgba(74,222,128,0)}100%{box-shadow:0 0 0 0 rgba(74,222,128,0)}}
+.avail h3{font-family:var(--serif);font-weight:600;font-size:clamp(1.05rem,1.8vw,1.3rem);color:#fff;margin-bottom:12px}
+.avail li{position:relative;padding:3px 0 3px 20px;font-size:0.88rem;color:rgba(233,245,236,0.88);list-style:none}
+.avail li::before{content:'✓';position:absolute;left:0;color:#4ade80;font-weight:700}
+.avail .roles{margin-top:15px;padding-top:14px;border-top:1px solid rgba(255,255,255,0.15)}
+.avail .roles .lbl{font-size:0.64rem;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:rgba(233,245,236,0.6);margin-bottom:8px;display:block}
+.avail .badge{background:rgba(255,255,255,0.09);border-color:rgba(255,255,255,0.22);color:#d9efe0}
+.clinks{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.clink{
+  display:flex;align-items:center;gap:12px;
+  background:#fffef9;border:1px solid rgba(34,21,7,0.08);
+  border-radius:11px;padding:13px 15px;text-decoration:none;
+  box-shadow:0 1px 2px rgba(34,21,7,0.05),0 5px 16px rgba(34,21,7,0.06);
+  transition:transform 0.2s,box-shadow 0.2s,border-color 0.2s;
+}
+.clink:hover{transform:translateY(-3px);border-color:var(--gold-line);box-shadow:0 2px 4px rgba(34,21,7,0.07),0 12px 30px rgba(34,21,7,0.12)}
+.clink .ic{
+  flex-shrink:0;width:36px;height:36px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--gold-tint);border:1px solid var(--gold-line);
+  color:var(--gold-deep);
+}
+.clink .ic svg{width:17px;height:17px}
+.clink .t{min-width:0}
+.clink .t strong{display:block;font-size:0.85rem;color:var(--ink);font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.clink .t span{font-size:0.68rem;font-weight:600;letter-spacing:0.09em;text-transform:uppercase;color:var(--ink-faint)}
+.clink.primary{grid-column:1/-1;background:linear-gradient(120deg,#2e1c08,#4a2f10);border-color:transparent}
+.clink.primary .t strong{color:#f6ecd9}
+.clink.primary .t span{color:rgba(246,236,217,0.6)}
+.clink.primary .ic{background:rgba(216,171,92,0.18);border-color:rgba(216,171,92,0.4);color:var(--gold)}
+.contact-quote{
+  font-family:var(--marker);font-size:clamp(1.4rem,2.6vw,1.9rem);
+  color:var(--gold);text-align:center;margin-top:30px;
+}
+.contact-sign{font-family:var(--hand);font-size:1.05rem;color:var(--ink-faint);text-align:center;margin-top:2px}
+
+.p-divider{border:none;border-top:1px dashed var(--gold-line);margin:22px 0}
+
+/* ════════════ REPLAY ════════════ */
+#replay-btn{
+  position:fixed;bottom:28px;right:28px;z-index:50;
+  background:rgba(20,12,4,0.7);border:1px solid rgba(201,169,110,0.4);
+  color:var(--gold);border-radius:30px;padding:8px 18px;
+  font-family:var(--hand);font-size:1rem;font-weight:600;
+  cursor:pointer;opacity:0;pointer-events:none;
+  transition:opacity 0.4s,background 0.2s;
+}
+#replay-btn.visible{opacity:1;pointer-events:all}
+#replay-btn:hover{background:rgba(201,169,110,0.2)}
+
+/* ════════════ RESPONSIVE ════════════ */
+@media(max-width:1024px){
+  .years,.pillars,.feat-awards{grid-template-columns:1fr 1fr}
+  .mini-awards{grid-template-columns:repeat(3,1fr)}
+}
+@media(max-width:860px){
+  .contact-grid,.pillars,.feat-awards,.years{grid-template-columns:1fr}
+  .mini-awards{grid-template-columns:1fr 1fr}
+  .cert-grid{grid-template-columns:1fr}
+  .kpis{grid-template-columns:repeat(3,1fr)}
+  .kpis .kpi:nth-child(4){grid-column:1/2}
+}
+@media(max-width:760px){
+  body{overflow:auto}
+  #board{position:relative;inset:auto;min-height:100svh;height:auto;
+    overflow:visible;border-width:12px;
+    display:flex;flex-direction:column;
+    padding:34px 18px 26px;
+  }
+  #writing-area{position:static;transform:none;width:100%;margin-bottom:26px}
+  #polaroid{position:static;order:-1;margin:0 auto 22px;transform:rotate(2.5deg);width:104px}
+  #polaroid img{height:120px !important}
+  #notes{position:static;inset:auto;
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:16px;width:min(400px,100%);margin:0 auto;
+    perspective:none;
+  }
+  .note{position:relative;left:auto;top:auto;width:100%;min-height:112px;
+    transform:rotate(var(--r));
+  }
+  .note-body{min-height:112px;padding:16px 10px 14px}
+  .note:last-child{grid-column:1/-1;width:calc(50% - 8px);margin:0 auto}
+  .note-lines{inset:28px 10px 12px;gap:14px}
+  #stat-strip{position:static;transform:rotate(-0.8deg);
+    margin:26px auto 0;flex-wrap:wrap;justify-content:center;
+    width:fit-content;max-width:100%;
+  }
+  .panel.open{top:2vh!important;left:3vw!important;width:94vw!important;height:96vh!important}
+  .clinks{grid-template-columns:1fr}
+  .kpis{grid-template-columns:1fr 1fr}
+  .kpis .kpi:nth-child(4){grid-column:auto}
+  .kpis .kpi:last-child{grid-column:1/-1}
+  .mini-awards{grid-template-columns:1fr}
+  .trow{padding-left:30px}
+  .timeline::before{left:5px}
+  .trow::before{left:-2px;width:13px;height:13px}
+  .folio-link .fl-cta{width:100%;justify-content:center}
+  #replay-btn{bottom:16px;right:14px;font-size:0.9rem;padding:6px 14px}
+}
+/* short laptop screens — shrink notes so nothing collides */
+@media(min-width:761px) and (max-height:760px){
+  .note{width:clamp(100px,10.5vw,138px);min-height:clamp(100px,10.5vw,138px)}
+  .note-body{min-height:clamp(100px,10.5vw,138px);padding:16px 10px 13px}
+  .note-lines{inset:26px 10px 12px;gap:14px}
+  .note-icon svg{width:26px;height:26px}
+  #writing-area{top:7%}
+  #stat-strip{bottom:2.5%}
+}
+@media(min-width:761px) and (max-height:620px){
+  .note-hint{display:none}
+  .note-lines{display:none}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:0.01ms !important;transition-duration:0.01ms !important}
+}
+</style>
+</head>
+<body>
+
+<!-- ════════════ BOARD ════════════ -->
+<div id="board">
+
+  <!-- Writing area -->
+  <div id="writing-area">
+    <div id="wr-name"></div>
+    <svg id="wr-underline" viewBox="0 0 440 14" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M4 9 Q110 3 220 9 Q330 15 436 9"/>
+    </svg>
+    <div id="wr-title"></div>
+    <div id="wr-question"></div>
+  </div>
+
+  <!-- Pinned polaroid -->
+  <figure id="polaroid">
+    <div class="pin"></div>
+    <img src="profile.jpg" alt="Fawaz Majeed">
+  </figure>
+
+  <!-- Sticky notes -->
+  <div id="notes">
+
+    <button class="note n-yellow" style="--r:-4deg;--nx:5%;--ny:44%" data-panel="experience" aria-label="Open Experience">
+      <span class="pin"></span>
+      <span class="note-body">
+        <span class="note-lines"><span></span><span></span><span></span><span></span></span>
+        <span class="note-icon"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="#2a1a0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="10" r="4.5"/><path d="M6.5 28c0-5.2 4.3-9.5 9.5-9.5s9.5 4.3 9.5 9.5"/></svg></span>
+        <span class="note-label">Experience</span>
+        <span class="note-hint">17+ yrs · 6 roles</span>
+      </span>
+    </button>
+
+    <button class="note n-green" style="--r:3deg;--nx:24%;--ny:53%" data-panel="projects" aria-label="Open Projects">
+      <span class="pin"></span>
+      <span class="note-body">
+        <span class="note-lines"><span></span><span></span><span></span><span></span></span>
+        <span class="note-icon"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="#2a1a0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h11l6 6v20H8z"/><path d="M19 3v6h6"/><line x1="11" y1="15" x2="21" y2="15"/><line x1="11" y1="19" x2="21" y2="19"/><line x1="11" y1="23" x2="17" y2="23"/></svg></span>
+        <span class="note-label">Projects</span>
+        <span class="note-hint">65+ delivered</span>
+      </span>
+    </button>
+
+    <button class="note n-blue" style="--r:-2deg;--nx:44%;--ny:43%" data-panel="expertise" aria-label="Open Expertise">
+      <span class="pin"></span>
+      <span class="note-body">
+        <span class="note-lines"><span></span><span></span><span></span><span></span></span>
+        <span class="note-icon"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="#2a1a0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4c-4.4 0-8 3.6-8 8 0 3.2 1.8 6 4.5 7.4V22h7v-2.6C22.2 18 24 15.2 24 12c0-4.4-3.6-8-8-8z"/><line x1="13" y1="25" x2="19" y2="25"/><line x1="14" y1="28" x2="18" y2="28"/></svg></span>
+        <span class="note-label">Expertise</span>
+        <span class="note-hint">4 pillars</span>
+      </span>
+    </button>
+
+    <button class="note n-peach" style="--r:4deg;--nx:63%;--ny:53%" data-panel="recognition" aria-label="Open Recognition">
+      <span class="pin"></span>
+      <span class="note-body">
+        <span class="note-lines"><span></span><span></span><span></span><span></span></span>
+        <span class="note-icon"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="#2a1a0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l3.3 7 7.7 1.1-5.6 5.5 1.4 7.7L16 20.6l-6.8 3.7 1.4-7.7L5 11.1l7.7-1.1z"/></svg></span>
+        <span class="note-label">Recognition</span>
+        <span class="note-hint">CIO-signed × 3</span>
+      </span>
+    </button>
+
+    <button class="note n-lavender" style="--r:-3deg;--nx:82%;--ny:43%" data-panel="contact" aria-label="Open Contact">
+      <span class="pin"></span>
+      <span class="note-body">
+        <span class="note-lines"><span></span><span></span><span></span><span></span></span>
+        <span class="note-icon"><svg viewBox="0 0 32 32" width="34" height="34" fill="none" stroke="#2a1a0a" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5h22a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H14l-6 6v-6H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="1.2" fill="#2a1a0a" stroke="none"/><circle cx="16" cy="13" r="1.2" fill="#2a1a0a" stroke="none"/><circle cx="20" cy="13" r="1.2" fill="#2a1a0a" stroke="none"/></svg></span>
+        <span class="note-label">Contact</span>
+        <span class="note-hint">Available now</span>
+      </span>
+    </button>
+
+  </div>
+
+  <!-- Pinned stat strip -->
+  <div id="stat-strip">
+    <div class="pin"></div>
+    <div class="strip-item"><span class="v">17+</span><span class="l">years in IT</span></div>
+    <div class="strip-item"><span class="v">65+</span><span class="l">projects</span></div>
+    <div class="strip-item"><span class="v">7</span><span class="l">Middle East countries</span></div>
+    <div class="strip-item"><span class="v">23</span><span class="l">sites</span></div>
+    <div class="strip-item"><span class="v">0</span><span class="l">business disruptions</span></div>
+  </div>
+
+</div>
+
+<!-- ════════════ OVERLAY ════════════ -->
+<div id="overlay"></div>
+
+<!-- ════════════ PANEL: EXPERIENCE ════════════ -->
+<div class="panel" id="panel-experience" role="dialog" aria-label="Career Journey">
+  <div class="panel-paper">
+    <button class="close-btn" onclick="closePanel()">← Back to board</button>
+    <div class="panel-eyebrow">the journey so far</div>
+    <h2 class="panel-title">Career Journey</h2>
+    <p class="panel-sub">Six chapters across 17+ years, from a 24×7 support desk for Louis Vuitton in Bangalore to running Louis Vuitton's IS&amp;T across the Middle East. The thread through all of it: keep the business running while it changes.</p>
+
+    <div class="timeline">
+
+      <div class="trow">
+        <article class="pcard">
+          <div class="job-top"><h3 class="job-co">Independent IT Consultant</h3></div>
+          <p class="job-meta">Self-employed <span class="sep">·</span> Remote <span class="sep">·</span> Aug 2025 – Present</p>
+          <ul class="plist">
+            <li>Independent IT and digital consulting for startups and SMBs across the UAE and India</li>
+            <li>Digital onboarding: designing customer and partner onboarding journeys, from forms and approvals to go-live</li>
+            <li>Platform delivery: scoping, building and launching web platforms for growing businesses</li>
+            <li>Project consulting: planning, delivery governance, vendor coordination and milestone-based roadmaps</li>
+          </ul>
+          <div class="badge-row">
+            <span class="badge">Consulting</span><span class="badge">Digital Onboarding</span><span class="badge">Platform Delivery</span><span class="badge">Project Management</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="trow">
+        <article class="pcard">
+          <div class="job-top"><h3 class="job-co">Travel, reset and upskilling</h3></div>
+          <p class="job-meta">Planned career break <span class="sep">·</span> Nov 2024 – Jul 2025</p>
+          <ul class="plist">
+            <li>Travelled, reset and upskilled after five years leading Louis Vuitton's Middle East IS&amp;T</li>
+            <li>Advanced Certificate in Data Science &amp; Decision Science, IIT Delhi</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="trow">
+        <article class="pcard flagship">
+          <span class="pin"></span>
+          <div class="job-top">
+            <h3 class="job-co">Louis Vuitton — LVMH Group</h3>
+            <span class="job-flag">Flagship role</span>
+          </div>
+          <p class="job-meta">Regional IT Manager, Middle East <span class="sep">·</span> Dubai, UAE <span class="sep">·</span> Aug 2019 – Oct 2024 <span class="sep">·</span> 5 Years</p>
+          <ul class="plist">
+            <li>End-to-end IS&amp;T for 23 sites across 7 Middle East countries: boutiques, regional head office, warehouse, customer service centre and dispatch centres, reporting to the Regional CFO and Paris CIO</li>
+            <li>Delivered 65+ projects with zero business disruption: store openings, Oracle XStore migrations, Azure cloud, RFID, e-commerce</li>
+            <li>Governed 40+ vendors across 7 countries, reducing cost through effective optimization and vendor negotiation</li>
+            <li>Led a Dubai team of 3 and built a distributed vendor delivery model for the other 6 countries</li>
+            <li>Selected for Leaders @ LV (2024), a 14-month leadership programme for candidates handpicked across LV EMEA, launched by the President of LV EMEA; rated Exceeding Expectations five years running</li>
+            <li>Reduced SLA breaches by 20% through ITIL-aligned incident, problem, change and major-incident governance</li>
+          </ul>
+          <div class="badge-row">
+            <span class="badge">ITSM</span><span class="badge">Oracle XStore</span><span class="badge">Azure</span><span class="badge">Cisco Meraki</span><span class="badge">ServiceNow</span><span class="badge">RFID</span><span class="badge">7 Countries</span>
+          </div>
+        </article>
+      </div>
+
+      <div class="trow">
+        <article class="pcard">
+          <div class="job-top"><h3 class="job-co">NIMR Automotive — EDGE Group</h3></div>
+          <p class="job-meta">System Administrator, leading the IT support team <span class="sep">·</span> Abu Dhabi and Al Ain <span class="sep">·</span> May 2016 – Aug 2019</p>
+          <ul class="plist">
+            <li>Led the IT support team through a greenfield facility build, orchestrating execution across systems, network vendors, contractors and procurement</li>
+            <li>Implemented ManageEngine ITSM and the ITIL framework from scratch — 25% faster response times</li>
+            <li>Migrated 500+ users to a new independent domain, in stages</li>
+            <li>100% backup compliance · VMware ESXi · HPE 3PAR · defence-grade security with Seclore IRM</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="trow">
+        <article class="pcard">
+          <div class="job-top"><h3 class="job-co">MDS Computers — on-site at ZADCO (ADNOC Group)</h3></div>
+          <p class="job-meta">IS&amp;T Project Coordinator <span class="sep">·</span> Abu Dhabi <span class="sep">·</span> Dec 2014 – May 2016</p>
+          <ul class="plist">
+            <li>Senior IT support at an Abu Dhabi oil &amp; gas major under ADNOC</li>
+            <li>Multi-site Windows migrations · Citrix SSO · built team SOPs and a knowledge wiki from scratch</li>
+            <li>Moved and set up a new office for 50+ users on schedule</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="trow">
+        <article class="pcard">
+          <div class="job-top"><h3 class="job-co">Accenture India — Client: RSA Ireland Insurance</h3></div>
+          <p class="job-meta">Live Service Team Lead / Problem Manager <span class="sep">·</span> Bangalore <span class="sep">·</span> Jun 2011 – May 2014</p>
+          <ul class="plist">
+            <li>Led a live service team of 15 engineers, with 8 development staff for change and release, handling 2,000+ tickets/month for a major European insurance client</li>
+            <li>Full problem-management lifecycle — 5 Whys, Fishbone RCA, client-facing PIR and MIR reporting</li>
+            <li>Dual role as senior AS/400 developer (RPGLE, CLLE, COBOL)</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="trow">
+        <article class="pcard">
+          <div class="job-top">
+            <h3 class="job-co">Valtech India — Client: Louis Vuitton Global</h3>
+            <span class="job-flag">Where it all started</span>
+          </div>
+          <p class="job-meta">Tech Support Team Lead / 24×7 Operations <span class="sep">·</span> Bangalore <span class="sep">·</span> Mar 2008 – Mar 2011</p>
+          <ul class="plist">
+            <li>24×7 IT support team lead for LV North America retail operations — 96% SLA compliance</li>
+            <li>Problem manager: incident trend analysis and permanent resolutions at scale</li>
+            <li>AS/400 retail applications for LV Global (RPGLE, CLLE, COBOL, DB2/400) — the beginning of the LV story</li>
+            <li>Three LV Client Delight Awards · Valtech Ruby, Emerald and Spark Awards</li>
+          </ul>
+        </article>
+      </div>
+
+    </div>
+
+    <article class="pcard certs" style="margin-top:26px">
+      <h3>Career at a glance</h3>
+      <ul class="plist cert-grid">
+        <li>2006 · B.E. Electronics &amp; Communication; IBM AS/400 training</li>
+        <li>2008 · Valtech: 24×7 support for Louis Vuitton's store system in 55 countries</li>
+        <li>2010 · Two weeks in Louis Vuitton Hong Kong stores; ITIL V3 Foundation</li>
+        <li>2011 · Accenture: Live Service lead and Problem Manager for RSA Insurance Ireland</li>
+        <li>2014 · Moved to the UAE: ZADCO (ADNOC Group)</li>
+        <li>2016 · NIMR: greenfield IT build for a defence vehicle maker</li>
+        <li>2019 · Louis Vuitton Middle East, from 25 August</li>
+        <li>2020 · First Louis Vuitton e-commerce launch in the Middle East</li>
+        <li>2022 · Airport stores year: 18 projects</li>
+        <li>2023 · Atlantis Dubai, the first LV resort store in the region</li>
+        <li>2024 · Leaders @ LV programme; last day at Louis Vuitton on 1 October</li>
+        <li>2025 · IIT Delhi certificate; independent consulting from August</li>
+      </ul>
+    </article>
+  </div>
+</div>
+
+<!-- ════════════ PANEL: PROJECTS ════════════ -->
+<div class="panel" id="panel-projects" role="dialog" aria-label="Project Portfolio">
+  <div class="panel-paper">
+    <button class="close-btn" onclick="closePanel()">← Back to board</button>
+    <div class="panel-eyebrow">five years, zero disruptions</div>
+    <h2 class="panel-title">Project Portfolio</h2>
+    <p class="panel-sub">Louis Vuitton Middle East · Aug 2019 – Oct 2024 · 65+ IS&amp;T projects across 7 Middle East countries.</p>
+
+    <div class="kpis">
+      <div class="kpi"><span class="val">+2 wks</span><span class="lbl">Ahead of schedule</span></div>
+      <div class="kpi"><span class="val">✓</span><span class="lbl">Under budget</span></div>
+      <div class="kpi"><span class="val">100%</span><span class="lbl">Scope completion</span></div>
+      <div class="kpi"><span class="val">96%</span><span class="lbl">Stakeholder sat.</span></div>
+      <div class="kpi"><span class="val">0</span><span class="lbl">Disruptions</span></div>
+    </div>
+
+    <article class="pcard" style="margin-bottom:22px">
+      <ul class="plist">
+        <li>20+ store projects: 9 new store openings, with the rest renovations, relocations and store tech upgrades</li>
+        <li>13+ system migrations and integrations · 22+ events and pop-ups</li>
+        <li>Oracle XStore migration across the region, with overnight cutovers and no trading downtime</li>
+        <li>Region-wide POS outage war room: trading restored in about two hours, with no recurrence</li>
+      </ul>
+    </article>
+
+    <a class="folio-link" href="https://fawazmajeed.github.io/projects/" target="_blank" rel="noopener">
+      <span class="fl-txt">
+        <strong>LV Five-Year Project Portfolio</strong>
+        <span>The full illustrated archive — every project, year by year</span>
+      </span>
+      <span class="fl-cta">Open Portfolio →</span>
+    </a>
+
+    <div class="years">
+      <article class="pcard ycard">
+        <h3 class="yr">2024 <small>Final chapter · Jan–Sep</small></h3>
+        <ul class="plist">
+          <li>Bahrain Marassi new store opening</li>
+          <li>Riyadh Solitaire new store tech go-live</li>
+          <li>RFID deployment UAE · Alpha · VisionArea ME</li>
+          <li>Planet TaxFree integration · KSA e-invoice</li>
+          <li>Pharrell pop-up Dubai Mall · Savoir Rêver Atlantis</li>
+        </ul>
+      </article>
+      <article class="pcard ycard">
+        <h3 class="yr">2023 <small>Peak year · 15 projects</small></h3>
+        <ul class="plist">
+          <li>Dubai Atlantis — first LV resort store in the ME</li>
+          <li>Doha Printemps · Dubai Mall VIC · Kuwait Salhia</li>
+          <li>TWIST go-live ME · Qatar KBRW · Teams walkie-talkie</li>
+          <li>Berluti MOE &amp; Dubai Mall relocations</li>
+        </ul>
+      </article>
+      <article class="pcard ycard">
+        <h3 class="yr">2022 <small>Airport stores era · 18 projects</small></h3>
+        <ul class="plist">
+          <li>Doha Airport South &amp; North new store openings</li>
+          <li>SEE LV Dubai Mall · FIFA screening Qatar · Croco UAE</li>
+          <li>Zscaler deployment ME · e-business card launch</li>
+          <li>Jordan Amman XStore · Carriyo ME · Shell Dubai CSC</li>
+        </ul>
+      </article>
+      <article class="pcard ycard">
+        <h3 class="yr">2021 <small>GCC-wide WAN upgrades</small></h3>
+        <ul class="plist">
+          <li>Dubai Airport DDF new store opening</li>
+          <li>WAN upgrades across Kuwait · Qatar · Bahrain</li>
+          <li>XStore migration Kuwait &amp; Qatar · first XStore upgrade</li>
+        </ul>
+      </article>
+      <article class="pcard ycard">
+        <h3 class="yr">2020 <small>E-commerce year</small></h3>
+        <ul class="plist">
+          <li>First LV e-commerce store launch in the Middle East</li>
+          <li>Dubai Mall flagship reopening · UAE hardware retrofit</li>
+          <li>WAN upgrades UAE &amp; KSA · Cisco Jabber deployment</li>
+        </ul>
+      </article>
+      <article class="pcard ycard">
+        <h3 class="yr">2019 <small>Day one · 25 August</small></h3>
+        <ul class="plist">
+          <li>Joined Louis Vuitton Middle East as Regional IT Manager</li>
+          <li>MOE store relocation · Dubai Mall temp store opening</li>
+          <li>Riyadh Croco event · Dubai trunk show · Doha high-end pop-up</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</div>
+
+<!-- ════════════ PANEL: EXPERTISE ════════════ -->
+<div class="panel" id="panel-expertise" role="dialog" aria-label="Expertise">
+  <div class="panel-paper">
+    <button class="close-btn" onclick="closePanel()">← Back to board</button>
+    <div class="panel-eyebrow">the toolkit</div>
+    <h2 class="panel-title">Expertise</h2>
+    <p class="panel-sub">Depth in ITSM. Breadth across everything else. Three disciplines I run as one, plus the data to steer them.</p>
+
+    <article class="pcard pillar" style="margin-bottom:16px">
+      <h3>Why three</h3>
+      <p>People often tell me to pick a lane: ITSM specialist, regional IT manager or project manager. I choose all three, because the best results happen where they meet. At Louis Vuitton Middle East that meant ITIL-run service across 23 sites in 7 countries, 65+ rollouts with zero business disruption, and an IT team that worked as a business partner rather than a help desk. Then I added a fourth dimension, data and decision science from IIT Delhi, so the numbers help prevent problems instead of only explaining them. A full service catalogue in one hire.</p>
+    </article>
+
+    <div class="pillars">
+      <article class="pcard pillar">
+        <h3><span class="idx">01</span> ITSM &amp; ITIL Governance</h3>
+        <p>Lifecycle ownership across Incident, Problem, Change, Major Incident, CMDB and CSI. Fewer SLA breaches, faster MTTR, root causes that stay resolved.</p>
+        <div class="badge-row">
+          <span class="badge">ITIL V3/V4</span><span class="badge">Major Incident</span><span class="badge">Problem Mgmt</span><span class="badge">ServiceNow</span><span class="badge">ManageEngine</span><span class="badge">SLA/OLA/XLA</span>
+        </div>
+      </article>
+      <article class="pcard pillar">
+        <h3><span class="idx">02</span> Regional IT Operations</h3>
+        <p>End-to-end IT ownership across multi-country environments — infrastructure, EUC, vendor governance, budget accountability. 23 sites, 7 Middle East markets, 40+ vendors, 99.9% uptime.</p>
+        <div class="badge-row">
+          <span class="badge">Multi-country Ops</span><span class="badge">Cisco Meraki</span><span class="badge">Azure</span><span class="badge">Zscaler</span><span class="badge">VMware ESXi</span><span class="badge">HPE 3PAR</span>
+        </div>
+      </article>
+      <article class="pcard pillar">
+        <h3><span class="idx">03</span> IT Project Delivery</h3>
+        <p>65+ technology rollouts — store openings, Oracle XStore migrations, Azure transitions, RFID, clienteling. Delivered on plan, about two weeks ahead on average, with zero business disruption.</p>
+        <div class="badge-row">
+          <span class="badge">Oracle XStore</span><span class="badge">PMI framework</span><span class="badge">Store Rollouts</span><span class="badge">Zero Downtime</span><span class="badge">RFID</span><span class="badge">Stakeholder Mgmt</span>
+        </div>
+      </article>
+      <article class="pcard pillar">
+        <h3><span class="idx">04</span> Data &amp; Decision Science</h3>
+        <p>Advanced Certificate, IIT Delhi 2025. Applying ISM, AHP and DEMATEL to root-cause analysis and predictive service analytics — data into decisions, not just dashboards. Automation too: a Power Automate onboarding flow that has new joiners fully ready on day one. Published frameworks and working AI prototypes on <a href="https://linkedin.com/in/fawazmajeed/recent-activity/all/" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">LinkedIn</a>.</p>
+        <div class="badge-row">
+          <span class="badge">IIT Delhi · 2025</span><span class="badge">ISM / DEMATEL</span><span class="badge">Power BI</span><span class="badge">Python</span><span class="badge">Power Automate</span><span class="badge">MS Copilot</span>
+        </div>
+      </article>
+    </div>
+
+    <article class="pcard stack-card">
+      <h3>Full stack — selected</h3>
+      <div class="badge-row">
+        <span class="badge">Oracle XStore</span><span class="badge">Cegid POS</span><span class="badge">SAP</span><span class="badge">SolarWinds</span><span class="badge">Grafana</span><span class="badge">Zabbix</span><span class="badge">Jira Service Mgmt</span><span class="badge">BMC DEIS</span><span class="badge">Altiris</span><span class="badge">Veritas BackupExec</span><span class="badge">Pulse Secure VPN</span><span class="badge">IPAM / Infoblox</span><span class="badge">Microsoft 365</span>
+      </div>
+    </article>
+  </div>
+</div>
+
+<!-- ════════════ PANEL: RECOGNITION ════════════ -->
+<div class="panel" id="panel-recognition" role="dialog" aria-label="Recognition">
+  <div class="panel-paper">
+    <button class="close-btn" onclick="closePanel()">← Back to board</button>
+    <div class="panel-eyebrow">earning the standard</div>
+    <h2 class="panel-title">Recognition</h2>
+    <p class="panel-sub">Awards signed by Valtech's COO and Louis Vuitton's Group CIO in my first three years, and a standard I have kept ever since.</p>
+
+    <div class="feat-awards">
+      <article class="pcard award">
+        <span class="pin"></span>
+        <div class="amark">★</div>
+        <h3>Leaders @ LV Programme</h3>
+        <p class="ameta">Louis Vuitton EMEA · 2024 · 14-month leadership programme</p>
+        <p>Selected from candidates across all Louis Vuitton EMEA regions for a 14-month leadership programme launched by the President of LV EMEA.</p>
+      </article>
+      <article class="pcard award">
+        <span class="pin"></span>
+        <div class="amark">🏆</div>
+        <h3>LV Client Delight Award × 3</h3>
+        <p class="ameta">Louis Vuitton Global · 2008 · 2009 · 2010</p>
+        <p>Signed by the Group CIO of Louis Vuitton, for commendable contribution to LV RMS maintenance and 24×7 support.</p>
+      </article>
+    </div>
+
+    <div class="mini-awards">
+      <article class="pcard award">
+        <div class="amark">◆</div>
+        <h3>Valtech Emerald Award</h3>
+        <p class="ameta">Apr 2010 · Signed by COO, Valtech India</p>
+      </article>
+      <article class="pcard award">
+        <div class="amark">●</div>
+        <h3>Valtech Ruby Award</h3>
+        <p class="ameta">May 2009 · Signed by COO, Valtech India</p>
+      </article>
+      <article class="pcard award">
+        <div class="amark">⚡</div>
+        <h3>Accenture Shining Star &amp; Excellence Awards</h3>
+        <p class="ameta">2012 · RSA Ireland project</p>
+      </article>
+      <article class="pcard award">
+        <div class="amark">✈</div>
+        <h3>LV Hong Kong Store Visit</h3>
+        <p class="ameta">LVMH Pacific · Jun 2010 · Two weeks on-site</p>
+      </article>
+      <article class="pcard award">
+        <div class="amark">✦</div>
+        <h3>Valtech Spark Award</h3>
+        <p class="ameta">Valtech India · Team excellence</p>
+      </article>
+      <article class="pcard award">
+        <div class="amark">↑</div>
+        <h3>Exceeding Expectations × 5</h3>
+        <p class="ameta">Louis Vuitton · 2019–2024 · Annual reviews</p>
+      </article>
+      <article class="pcard award">
+        <div class="amark">✉</div>
+        <h3>ITU Certificate of Appreciation</h3>
+        <p class="ameta">WTDC-14 · Dubai · Apr 2014</p>
+      </article>
+    </div>
+
+    <article class="pcard certs">
+      <h3>Qualifications &amp; Certifications</h3>
+      <ul class="plist cert-grid">
+        <li>Advanced Certificate — Data &amp; Decision Science · IIT Delhi · 2024–2025</li>
+        <li>Python Essentials · UAE · Jan 2025</li>
+        <li>PMP Exam Preparation Training (PMI framework) · UAE · Dec 2014</li>
+        <li>MCSE Training Programme · G-TEC · Sep 2014</li>
+        <li>ITIL V3 Foundation — EXIN · Bangalore · Oct 2010</li>
+        <li>IBM AS/400 Programming &amp; System Concepts · India · Jul 2006</li>
+        <li>B.E. Electronics &amp; Communication Engineering · P.A. College of Engineering, VTU · Jun 2006</li>
+      </ul>
+    </article>
+  </div>
+</div>
+
+<!-- ════════════ PANEL: CONTACT ════════════ -->
+<div class="panel" id="panel-contact" role="dialog" aria-label="Contact">
+  <div class="panel-paper">
+    <button class="close-btn" onclick="closePanel()">← Back to board</button>
+    <div class="panel-eyebrow">let's talk</div>
+    <h2 class="panel-title">Get in Touch</h2>
+    <p class="panel-sub">Available immediately, open to relocation — full-time, hybrid, remote or consulting.</p>
+
+    <div class="contact-grid">
+      <aside class="avail">
+        <h3><span class="dot"></span>Available Immediately</h3>
+        <ul>
+          <li>Open to full-time, hybrid, remote and consulting roles</li>
+          <li>No notice period — immediate start</li>
+          <li>Middle East · Europe · APAC · Remote</li>
+          <li>10 years based in the UAE across defence, oil and gas and luxury retail — zero ramp-up on Middle East markets</li>
+        </ul>
+        <div class="roles">
+          <span class="lbl">Target roles</span>
+          <div class="badge-row" style="margin-top:0">
+            <span class="badge">Head of IT</span>
+            <span class="badge">IT Director</span>
+            <span class="badge">Regional IT Manager</span>
+            <span class="badge">IT Service Delivery Manager</span>
+          </div>
+        </div>
+      </aside>
+
+      <div class="clinks">
+        <a class="clink primary" href="https://calendar.app.google/bKuHMxissXezL4kTA" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+          <span class="t"><strong>Book a 15-minute call</strong><span>Google Calendar</span></span>
+        </a>
+        <a class="clink" href="mailto:Fawaz.majeed@yahoo.com">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span>
+          <span class="t"><strong>Fawaz.majeed@yahoo.com</strong><span>Email</span></span>
+        </a>
+        <a class="clink" href="https://linkedin.com/in/fawazmajeed" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg></span>
+          <span class="t"><strong>linkedin.com/in/fawazmajeed</strong><span>LinkedIn</span></span>
+        </a>
+        <a class="clink" href="https://wa.me/971505358094" target="_blank" rel="noopener">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+          <span class="t"><strong>+971 50 535 8094</strong><span>WhatsApp · UAE</span></span>
+        </a>
+        <a class="clink" href="tel:+971505358094">
+          <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+          <span class="t"><strong>+971505358094</strong><span>Phone · UAE</span></span>
+          <span class="t"><strong>+918089119877</strong><span>Phone · India</span></span>
+        </a>
+      </div>
+    </div>
+
+    <p class="contact-quote">“Structure. Scale. Move.”</p>
+    <p class="contact-sign">— Fawaz Majeed</p>
+    <p class="contact-sign" style="font-size:0.82rem;margin-top:14px">This site uses Google Analytics cookies to count visits.</p>
+  </div>
+</div>
+
+<!-- ════════════ REPLAY ════════════ -->
+<button id="replay-btn" onclick="startSequence()">↺ Replay intro</button>
+
+<script>
+const board      = document.getElementById('board');
+const overlay    = document.getElementById('overlay');
+const wrName     = document.getElementById('wr-name');
+const wrUnder    = document.getElementById('wr-underline');
+const wrTitle    = document.getElementById('wr-title');
+const wrQuestion = document.getElementById('wr-question');
+const notes      = document.querySelectorAll('.note');
+const replayBtn  = document.getElementById('replay-btn');
+const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let currentPanel = null;
+let windTimer = null;
+
+/* ── write utility ── */
+function write(el, text, delay, cb) {
+  if (reduceMotion) { el.textContent = text; if (cb) cb(); return; }
+  el.innerHTML = '';
+  let i = 0;
+  const cursor = document.createElement('span');
+  cursor.className = 'cursor';
+  el.appendChild(cursor);
+  const iv = setInterval(() => {
+    if (i < text.length) {
+      cursor.before(document.createTextNode(text[i]));
+      i++;
+    } else {
+      clearInterval(iv);
+      cursor.remove();
+      if (cb) cb();
+    }
+  }, delay);
+}
+
+/* ── intro sequence ── */
+function startSequence() {
+  replayBtn.classList.remove('visible');
+  notes.forEach(n => {
+    n.classList.remove('dropped','fluttering');
+    n.style.opacity = '0';
+  });
+  wrName.innerHTML = '';
+  wrUnder.querySelector('path').style.strokeDashoffset = '420';
+  wrTitle.innerHTML = '';
+  wrQuestion.innerHTML = '';
+
+  setTimeout(() => {
+    board.classList.add('visible');
+    setTimeout(() => {
+      write(wrName, 'Fawaz Majeed', 85, () => {
+        setTimeout(() => { wrUnder.querySelector('path').style.strokeDashoffset = '0'; }, 100);
+        setTimeout(() => {
+          write(wrTitle, 'Senior IT Leader', 32, () => {
+            setTimeout(() => {
+              write(wrQuestion, 'What would you like to know about my background?', 21, () => {
+                setTimeout(dropNotes, reduceMotion ? 0 : 600);
+              });
+            }, reduceMotion ? 0 : 400);
+          });
+        }, reduceMotion ? 0 : 450);
+      });
+    }, reduceMotion ? 0 : 400);
+  }, 200);
+}
+
+/* ── drop notes ── */
+function dropNotes() {
+  notes.forEach((note, i) => {
+    setTimeout(() => {
+      note.classList.add('dropped');
+      note.style.opacity = '1';
+    }, reduceMotion ? 0 : i * 240);
+  });
+  setTimeout(() => {
+    replayBtn.classList.add('visible');
+    if (!reduceMotion) startWind();
+    openFromHash();
+  }, reduceMotion ? 100 : notes.length * 240 + 800);
+}
+
+/* ── wind flutter ── */
+function startWind() {
+  if (windTimer) clearTimeout(windTimer);
+  function blow() {
+    const dropped = Array.from(notes).filter(n => n.classList.contains('dropped') && !n.classList.contains('fluttering'));
+    if (dropped.length) {
+      const pick = dropped[Math.floor(Math.random() * dropped.length)];
+      pick.classList.add('fluttering');
+      pick.addEventListener('animationend', () => pick.classList.remove('fluttering'), { once: true });
+    }
+    windTimer = setTimeout(blow, 2800 + Math.random() * 5000);
+  }
+  windTimer = setTimeout(blow, 1500 + Math.random() * 3000);
+}
+
+/* ── open / close panels ── */
+function openPanel(name, fromEl) {
+  const panel = document.getElementById('panel-' + name);
+  if (!panel || currentPanel) return;
+  if (fromEl) {
+    const rect = fromEl.getBoundingClientRect();
+    panel.style.top    = rect.top    + 'px';
+    panel.style.left   = rect.left   + 'px';
+    panel.style.width  = rect.width  + 'px';
+    panel.style.height = rect.height + 'px';
+  } else {
+    panel.style.top = '30vh'; panel.style.left = '35vw';
+    panel.style.width = '30vw'; panel.style.height = '40vh';
+  }
+  overlay.classList.add('dim');
+  currentPanel = panel;
+  history.replaceState(null, '', '#' + name);
+  requestAnimationFrame(() => {
+    panel.style.display = 'block';
+    requestAnimationFrame(() => panel.classList.add('open'));
+  });
+}
+function closePanel() {
+  if (!currentPanel) return;
+  const panel = currentPanel;
+  panel.classList.remove('open');
+  overlay.classList.remove('dim');
+  history.replaceState(null, '', location.pathname);
+  panel.addEventListener('transitionend', () => {
+    panel.style.display = 'none';
+    currentPanel = null;
+  }, { once: true });
+  setTimeout(() => { if (currentPanel === panel) { panel.style.display='none'; currentPanel = null; } }, 600);
+}
+notes.forEach(note => {
+  note.addEventListener('click', () => openPanel(note.dataset.panel, note));
+});
+overlay.addEventListener('click', closePanel);
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closePanel(); });
+
+/* ── deep links: fawazmajeed.in/#projects opens the panel ── */
+function openFromHash() {
+  const name = location.hash.replace('#','');
+  if (!name) return;
+  const note = document.querySelector('.note[data-panel="' + name + '"]');
+  if (note) openPanel(name, note);
+}
+
+/* ── analytics: count clicks on contact and portfolio links ── */
+document.querySelectorAll('#panel-contact a.clink, a.folio-link').forEach(a => {
+  a.addEventListener('click', () => {
+    if (typeof gtag !== 'function') return;
+    const kind = a.classList.contains('folio-link') ? 'portfolio_archive'
+      : a.href.startsWith('mailto:') ? 'email'
+      : a.href.startsWith('tel:') ? 'phone'
+      : a.href.includes('wa.me') ? 'whatsapp'
+      : a.href.includes('linkedin') ? 'linkedin'
+      : a.href.includes('calendar') ? 'book_call' : 'other';
+    gtag('event', 'contact_click', { link_type: kind, link_url: a.href });
+  });
+});
+
+/* ── boot ── */
+startSequence();
+</script>
+</body>
+</html>
