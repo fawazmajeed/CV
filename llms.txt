@@ -5,7 +5,7 @@
 Based in Dubai, UAE. Available immediately, open to relocation — full-time, hybrid, remote or consulting.
 
 ## Louis Vuitton Middle East case study
-- https://fawazmajeed.in/louis-vuitton-middle-east: Fawaz Majeed ran IT directly for Louis Vuitton Middle East as Regional IT Manager, Aug 2019 – Oct 2024. 23 sites in 7 countries, reporting to the Regional CFO and the Paris CIO, a Dubai team of 3, 40+ vendors, 65+ projects with zero business disruption. Includes the outage, COVID, airport store and warehouse stories, and a recruiter FAQ.
+- https://fawazmajeed.in/louis-vuitton-middle-east: Fawaz Majeed ran IT directly for Louis Vuitton Middle East as Regional IT Manager, Aug 2019 – Oct 2024. 23 sites in 7 countries, reporting to the Regional CFO and the Paris CIO, a Dubai team of 3, 40+ vendors, 65+ projects with zero business disruption. Includes stories on the region-wide outage, COVID continuity, airport stores, warehouse resilience, Atlantis The Royal, one standard across every site, Meraki network modernisation, device security, pop-ups including the FIFA World Cup activation in Doha, and RFID, plus a Q&A.
 - https://fawazmajeed.in/louis-vuitton-middle-east-projects: the full project log, year by year from 2019 to 2024 (65+ projects: 9 new store sites, 8+ renovations and relocations, 22+ pop-ups and events, 13+ system migrations and integrations).
 
 ## Target roles
